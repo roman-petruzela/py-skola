@@ -1,0 +1,101 @@
+﻿ID,Mesto,Kraj,Pocet_Obyvatel,Rozloha_km2
+1,Praha,Hlavní město Praha,1357326,496.2
+2,Brno,Jihomoravský,396101,230.2
+3,Ostrava,Moravskoslezský,279791,214.2
+4,Plzeň,Plzeňský,181240,137.7
+5,Liberec,Liberecký,107386,106.1
+6,Olomouc,Olomoucký,101429,103.3
+7,České Budějovice,Jihočeský,96412,55.6
+8,Hradec Králové,Královéhradecký,93035,105.7
+9,Pardubice,Pardubický,92149,82.7
+10,Zlín,Zlínský,74157,102.8
+11,Havířov,Moravskoslezský,70000,32.1
+12,Kladno,Středočeský,68436,36.9
+13,Most,Ústecký,63255,86.9
+14,Opava,Moravskoslezský,55290,90.6
+15,Frýdek-Místek,Moravskoslezský,53899,51.6
+16,Karviná,Moravskoslezský,49881,40.4
+17,Jihlava,Vysočina,52548,87.9
+18,Teplice,Ústecký,50849,23.8
+19,Děčín,Ústecký,46793,117.7
+20,Karlovy Vary,Karlovarský,49000,59.1
+21,Chomutov,Ústecký,46309,29.2
+22,Jablonec nad Nisou,Liberecký,45802,31.4
+23,Mladá Boleslav,Středočeský,44990,28.9
+24,Prostějov,Olomoucký,43538,39.0
+25,Přerov,Olomoucký,41634,58.5
+26,Česká Lípa,Liberecký,37202,66.1
+27,Třebíč,Vysočina,34712,35.4
+28,Třinec,Moravskoslezský,34266,85.4
+29,Tábor,Jihočeský,34320,62.2
+30,Znojmo,Jihomoravský,33764,65.9
+31,Příbram,Středočeský,32743,33.4
+32,Cheb,Karlovarský,31920,96.4
+33,Kolín,Středočeský,33289,34.9
+34,Trutnov,Královéhradecký,29432,76.4
+35,Písek,Jihočeský,30779,63.2
+36,Orlová,Moravskoslezský,28296,24.7
+37,Kroměříž,Zlínský,28089,50.8
+38,Šumperk,Olomoucký,25474,27.9
+39,Vsetín,Zlínský,25226,57.6
+40,Uherské Hradiště,Zlínský,24812,21.3
+41,Břeclav,Jihomoravský,24544,77.1
+42,Hodnonín,Jihomoravský,23828,63.3
+43,Český Těšín,Moravskoslezský,23487,33.8
+44,Litoměřice,Ústecký,22950,18.0
+45,Litvínov,Ústecký,22684,40.7
+46,Krnov,Moravskoslezský,22716,44.3
+47,Nový Jičín,Moravskoslezský,22996,36.5
+48,Sokolov,Karlovarský,22155,22.9
+49,Chrudim,Pardubický,23443,33.2
+50,Havlíčkův Brod,Vysočina,23398,42.5
+51,Strakonice,Jihočeský,22428,21.9
+52,Valašské Meziříčí,Zlínský,22141,35.4
+53,Klatovy,Plzeňský,22140,80.7
+54,Jindřichův Hradec,Jihočeský,20727,74.3
+55,Vyškov,Jihomoravský,20807,50.5
+56,Kutná Hora,Středočeský,20908,33.1
+57,Náchod,Královéhradecký,19936,21.3
+58,Blansko,Jihomoravský,20174,50.6
+59,Žďár nad Sázavou,Vysočina,20525,35.1
+60,Louny,Ústecký,18121,24.3
+61,Jirkov,Ústecký,19183,17.1
+62,Beroun,Středočeský,20809,31.3
+63,Kadaň,Ústecký,18131,23.0
+64,Poděbrady,Středočeský,14902,33.7
+65,Brandýs nad Labem-Stará Boleslav,Středočeský,19767,22.7
+66,Říčany,Středočeský,16775,25.8
+67,Žatec,Ústecký,19053,42.7
+68,Mělník,Středočeský,19710,24.9
+69,Hranice,Olomoucký,17978,49.8
+70,Ostrov,Karlovarský,16494,25.4
+71,Tachov,Plzeňský,13038,40.8
+72,Rakovník,Středočeský,15574,18.5
+73,Neratovice,Středočeský,16217,20.0
+74,Česká Třebová,Pardubický,15209,41.0
+75,Varnsdorf,Ústecký,14757,26.2
+76,Bílina,Ústecký,14725,32.5
+77,Klášterec nad Ohří,Ústecký,14324,47.8
+78,Ústí nad Orlicí,Pardubický,14090,36.4
+79,Turnov,Liberecký,14472,22.7
+80,Chodov,Karlovarský,12649,14.3
+81,Rokycany,Plzeňský,14383,30.7
+82,Svitavy,Pardubický,16242,24.9
+83,Český Krumlov,Jihočeský,12907,22.2
+84,Hlučín,Moravskoslezský,13714,21.1
+85,Šternberk,Olomoucký,13239,48.8
+86,Zábřeh,Olomoucký,13444,34.6
+87,Roudnice nad Labem,Ústecký,12770,16.7
+88,Aš,Karlovarský,12804,55.9
+89,Krupka,Ústecký,12779,46.6
+90,Mariánské Lázně,Karlovarský,12752,51.8
+91,Jaroměř,Královéhradecký,12378,23.9
+92,Vrchlabí,Královéhradecký,12131,27.7
+93,Vysoké Mýto,Pardubický,12335,42.0
+94,Týn nad Vltavou,Jihočeský,7850,63.0
+95,Boskovice,Jihomoravský,11994,27.8
+96,Holešov,Zlínský,11556,33.9
+97,Vlašim,Středočeský,11438,41.4
+98,Uničov,Olomoucký,11156,48.3
+99,Pelhřimov,Vysočina,16420,95.3
+100,Velké Meziříčí,Vysočina,11536,25.7

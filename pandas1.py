@@ -1,3 +1,5 @@
+from ast import While
+
 import pandas
 def pr0():
     mesta = pandas.read_csv("mesta.csv",encoding="utf-8")
@@ -64,4 +66,47 @@ def pr7():
     mesta2=mesta[["kraj","mesto"]].copy()
     jmeno=input("Zadej jmeno: ")
     mesta2.to_csv(jmeno if jmeno.endswith(".csv") else jmeno + ".csv", index=False, encoding="utf-8")
-pr7()
+
+def pr7v2():
+    mesta = pandas.read_csv('mesta2.csv',encoding="utf-8")
+    mesta2 = mesta[["kraj","mesto"]].copy()
+    mesta2 = mesta2.sort_values(by=["kraj","mesto"], ascending=[True,False]) # pyright: ignore
+    print(mesta2)
+    jmeno=input("Zadej jmeno: ").strip()
+    mesta2.to_csv(jmeno if jmeno.endswith(".csv") else jmeno + ".csv", index=False, encoding="utf-8")
+
+def pr8(cesta):
+    tabul = pandas.read_csv(cesta,encoding="utf-8")
+    for sloupec in range(tabul.shape[1]):
+        tabul2=tabul.iloc[:,[sloupec]].copy()
+        tabul2.to_csv("sloupec"+str(sloupec+1)+cesta,index=False,encoding="utf-8")
+        print("Vytvoren "+"sloupec"+str(sloupec+1)+cesta)
+
+def pr9(cesta):
+    tabul = pandas.read_csv(cesta,encoding="utf-8")
+    while True:
+        volba = input("Vypsat: \n1-celou tabulku\n2-Pocet radku a sloupcu\n3-zobrazit po sloupcich\n4-konec\n:")
+        if volba == "1":
+            print(tabul)
+        elif volba == "2":
+            print(f"Pocet radku:{tabul.shape[0]}\nPocet sloupcu:{tabul.shape[1]}")
+        elif volba == "3":
+            for sloupec in range(tabul.shape[1]):
+                tabul2=tabul.iloc[:,[sloupec]].copy()
+                print(tabul2)
+        elif volba == "4":
+            break
+        else:
+            print("Spatna volba")
+#pr9("mesta.csv")
+
+def pr10():
+    tabul = pandas.read_csv("mesta_cr_100.csv",encoding="utf-8")
+    prumer = tabul["Pocet_Obyvatel"].mean()
+    print("Prumerny pocet obyvatel: ",prumer)
+    radky = tabul.shape
+    for i in range(radky[0]):
+        hodnota= tabul.iloc[i,3]
+        if hodnota>prumer:
+            print(tabul.iloc[i,2],tabul.iloc[i,1], tabul.iloc[i,3])
+pr10()
