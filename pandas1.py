@@ -153,6 +153,9 @@ def pr13(cesta):
     )
     tabulka = tabulka.sort_values(by=["prodáno"],ascending=False) # pyright: ignore
     print(tabulka)
+    ulozit = input("Chcete data ulozit? (Y/n):\n")
+    if ulozit in ["n","N"]:
+        return
     nazev = input("Zadejte nazev souboru:\n")
     tabulka.to_csv(nazev if nazev.endswith(".csv") else nazev + ".csv")
     print("Tabulka ulozena")
