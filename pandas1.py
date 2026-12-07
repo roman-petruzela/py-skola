@@ -1,5 +1,6 @@
 from ast import While
 
+from numpy._core.strings import endswith
 import pandas
 def pr0():
     mesta = pandas.read_csv("mesta.csv",encoding="utf-8")
@@ -109,4 +110,50 @@ def pr10():
         hodnota= tabul.iloc[i,3]
         if hodnota>prumer:
             print(tabul.iloc[i,2],tabul.iloc[i,1], tabul.iloc[i,3])
-pr10()
+#pr10()
+
+def pr11(cesta):
+    tabulka = pandas.read_csv(cesta,encoding="utf-8")
+    tabulka = tabulka[["Kraj","Mesto","Pocet_Obyvatel"]].copy()
+    tabulka = tabulka.sort_values(by=["Kraj","Pocet_Obyvatel"], ascending=[True,False]) # pyright: ignore
+    print(tabulka)
+    tabulka.to_csv("sorted"+cesta,index=False,encoding="utf-8")
+#pr11("mesta_cr_100.csv")
+
+def pr12(cesta):
+    tabulka = pandas.read_csv(cesta,encoding="utf-8")
+    tabulka["hustota"] = round(tabulka["Pocet_Obyvatel"]/tabulka["Rozloha_km2"],1)
+    def kategorii(pocet):
+        if pocet>=100000:
+            return "Velke mesto"
+        if pocet >= 20000:
+            return "Stredni mesto"
+        return "Male mesto"
+    tabulka["kategorie"] = tabulka["Pocet_Obyvatel"].apply(kategorii)
+    tabulka["kategorie"] = pandas.cut(
+        tabulka["Pocet_Obyvatel"],
+        bins=[0, 20000, 100000, float("inf")],
+        labels=["Male mesto", "Stredni mesto", "Velke mesto"],
+        right=False,
+    )
+    print(tabulka.head(10))
+    tabulka.to_csv("hustota"+cesta,index=False,encoding="utf-8-sig")
+
+#pr12("mesta_cr_100.csv")
+
+def pr13(cesta):
+    tabulka = pandas.read_csv(cesta,encoding="utf-8")
+    tabulka = tabulka[["název","cena","prodáno"]]
+    tabulka["trzby"] = tabulka["cena"] * tabulka["prodáno"]
+    tabulka["hodnocení_prodeje"] = pandas.cut(
+        tabulka["prodáno"],
+        bins=[0,50,200,float("inf")],
+        labels=["slabe","dobre","bestseller"],
+        right=False,
+    )
+    tabulka = tabulka.sort_values(by=["prodáno"],ascending=False) # pyright: ignore
+    print(tabulka)
+    nazev = input("Zadejte nazev souboru:\n")
+    tabulka.to_csv(nazev if nazev.endswith(".csv") else nazev + ".csv")
+    print("Tabulka ulozena")
+pr13("knihy.csv")
