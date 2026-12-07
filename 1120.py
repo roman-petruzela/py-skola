@@ -75,5 +75,24 @@ def nakemena():
 def nakemena2(jmena):
     return [" ".join(slovo.capitalize() for slovo in jmeno.split()) for jmeno in jmena]
 
-jmena = ["kamil socha", "frajer velky", "frajer mensi", "jan novak", "mi bombo"]
-print(nakemena2(jmena))
+jmena = ["kamil socha", "frajer velky", "frajer mensi", "jan novak", "mi bombo", "nekdo faktdlouhy "]
+#print(nakemena2(jmena))
+
+def nakemena3(jmena):
+    seznam=[]
+    for i in jmena:
+        jmeno=i.split()
+        seznam.append(jmeno[0][0].upper()+"."+jmeno[1][0].upper()+".")
+    return seznam
+#for i in nakemena3(jmena):
+#    print(i,end="; ")
+
+
+
+
+def nejdelsi(jmena):
+    dlh=max(len(jmeno.split()[1]) for jmeno in jmena)
+    return [j for j in jmena if len(j.split()[1])==dlh]
+
+jmena = ["kamil socha", "frajer velky", "frajer mensi", "jan novak", "mi bombo", "nekdo faktdlouhy "]
+print(nejdelsi(jmena))
